@@ -1,0 +1,10 @@
+1. 'Electronics' is the top-selling category, contributing 11,803,079 in total sales.
+2. The 'North' region has the highest average profit per order at 4,758.65.
+3. Overall profit margin across all cleaned records is 28.23%.
+4. Average customer rating is 3.97 out of 5 across 1201 cleaned records.
+5. Average discount applied is 9.3%, and it correlates -0.22 with profit.
+6. 2023-01 was the strongest month by total sales (1,054,097).
+7. 'Cash On Delivery' is the most frequently used payment mode.
+8. 24 exact duplicate records were found and removed from the raw data.
+9. 5 records had invalid negative quantities, corrected via sign-error handling.
+10. IQR-based capping affected 114 outlier data points across Sales, UnitPrice and Quantity, without deleting any records.
